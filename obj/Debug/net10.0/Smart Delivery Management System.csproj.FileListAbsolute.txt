@@ -1,0 +1,16 @@
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\Smart Delivery Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\Smart Delivery Management System.AssemblyInfoInputs.cache
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\Smart Delivery Management System.AssemblyInfo.cs
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\Smart Delivery Management System.csproj.CoreCompileInputs.cache
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\bin\Debug\net10.0\Smart Delivery Management System.exe
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\bin\Debug\net10.0\Smart Delivery Management System.deps.json
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\bin\Debug\net10.0\Smart Delivery Management System.runtimeconfig.json
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\bin\Debug\net10.0\Smart Delivery Management System.runtimeconfig.dev.json
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\bin\Debug\net10.0\Smart Delivery Management System.dll
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\bin\Debug\net10.0\Smart Delivery Management System.pdb
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\Smart Delivery Management System.dll
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\refint\Smart Delivery Management System.dll
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\Smart Delivery Management System.pdb
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\Smart Delivery Management System.genruntimeconfig.cache
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\ref\Smart Delivery Management System.dll
+C:\Users\ziad mahomoud\source\repos\Smart Delivery Management System\Smart Delivery Management System\obj\Debug\net10.0\Smart De.DB5E3172.Up2Date
